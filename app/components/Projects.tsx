@@ -5,11 +5,27 @@ import { useEffect, useState } from 'react'
 
 const projects = [
   {
+    title: 'Human Resource Information System (HRIS) with Face Recognition and LBS',
+    tags: ['Golang', 'Fiber', 'MongoDB', 'Flutter', 'JWT', 'REST API'],
+    desc: 'Developed a mobile-based HRIS for employee attendance and management, integrating Face Recognition for identity verification and Location Based Service (LBS) for geolocation validation. Built backend services using Golang, Fiber, and MongoDB, designing RESTful APIs for authentication and employee modules. Improved attendance accuracy and reduced fraudulent check-ins.',
+    tagColors: { Golang: '#00ADD8', Fiber: '#000000', MongoDB: '#47A248', Flutter: '#02569B', JWT: '#000000', 'REST API': '#FF6F00' },
+    images: ['/images/absen1.png', '/images/absen2.png', '/images/absen3.png', '/images/absen4.png', '/images/absen5.png', '/images/absen6.jpeg', '/images/absen7.jpeg', '/images/absen8.jpeg'],
+    github: 'https://github.com/Samuelleonardonainggolan/HRIS.git',
+  },
+  // {
+  //   title: 'Coding Camp Powered by DBS Foundation - AI Engineer',
+  //   tags: ['Python', 'Machine Learning', 'Data Processing', 'Scikit-learn', 'Pandas'],
+  //   desc: 'Developed and applied machine learning models for data analysis and prediction tasks. Performed data preprocessing, feature engineering, and model evaluation. Collaborated in project-based learning activities to solve real-world problems using AI approaches, utilizing Python and machine learning libraries for model development and experimentation.',
+  //   tagColors: { Python: '#3776AB', 'Machine Learning': '#FF9900', 'Data Processing': '#1572B6', 'Scikit-learn': '#F7931E', Pandas: '#150458' },
+  //   images: ['/images/profile.jpg', '/images/profile.jpg', '/images/profile.jpg'],
+  // },
+  {
     title: 'Pemesanan Tiket Konser - Ticketist',
     tags: ['Java', 'FXML', 'Scene Builder', 'MySQL', 'OOP'],
     desc: 'A Java-based concert ticket reservation system developed with FXML and Scene Builder. The platform supports two roles: Audience and Admin. Audience can register, log in, browse events and artists, select ticket categories, book seats, view payment status, and make payments. Admins are provided with full CRUD management for events, artists, areas, and ticket categories, as well as payment approval workflows. The system is built with an OOP structure documenting Use Case Diagrams, Class Diagrams, and a fully relational MySQL database.',
     tagColors: { Java: '#F7DF1E', FXML: '#000000', SceneBuilder: '#3776AB', MySQL: '#FF6F00' },
-    images: ['/images/profile.jpg', '/images/profile.jpg', '/images/profile.jpg'],
+    images: ['/images/1.jpg', '/images/3.jpg', '/images/4.jpg', '/images/6.jpg', '/images/8.jpg'],
+    github: '',
   },
   {
     title: 'Sistem Informasi SD Swasta Filadelfia Tarutung Berbasis Website',
@@ -17,13 +33,15 @@ const projects = [
     desc: 'The platform enables seamless access for public users to explore school profiles, latest news, facilities, and alumni data, while providing an admin dashboard for the principal to efficiently manage content through full CRUD operations. This system addresses inefficiencies in traditional communication channels by delivering structured, accurate, and real-time information. Designed with a responsive UI and built using PHP, MySQL, and Bootstrap, the project follows software engineering best practices including system analysis, use case modeling, ERD design, and structured database implementation.',
     tagColors: { HTML: '#E34F26', CSS: '#1572B6', JavaScript: '#F7DF1E', PHP: '#777BB4', MySQL: '#4479A1', Bootstrap: '#7952B3' },
     images: ['/images/profile.jpg', '/images/profile.jpg', '/images/profile.jpg'],
+    github: 'https://github.com/Samuelleonardonainggolan/PROYEK.git',
   },
   {
     title: 'Sistem Informasi Harga Pasar Toba Berbasis Web dan Mobile',
     tags: ['React', 'Flutter', 'Golang', 'REST API', 'MySQL', 'JWT'],
     desc: 'The platform serves multiple stakeholders including government (Koperindag), market managers, and the public, enabling real-time price monitoring, multi-market data aggregation, and data-driven decision making. Key features include role-based authentication, centralized price management, category and market administration, historical price tracking with graphical insights, and automated report generation (PDF/Excel). Built using Flutter for mobile, web technologies for frontend, and Golang RESTful APIs with MySQL database. Developed following Waterfall methodology with complete system design artifacts including UML diagrams, ERD, and structured software engineering practices.',
     tagColors: { React: '#61DAFB', Flutter: '#02569B', 'Golang': '#00ADD8', 'REST API': '#FF6F00', MySQL: '#4479A1', JWT: '#000000' },
-    images: ['/images/profile.jpg', '/images/profile.jpg', '/images/profile.jpg'],
+    images: ['/images/pasar1.png', '/images/pasar2.png', '/images/pasar3.png', '/images/pasar4.png', '/images/pasar5.jpeg', '/images/pasar6.png'],
+    github: 'https://github.com/yosiagurning/AdminRetribusiHarga.git',
   },
   // {
   //   title: 'Sistem Informasi Administrasi Yayasan Pendidikan Anak Rumah Damai',
@@ -76,6 +94,14 @@ function TagBadge({ label }: { label: string }) {
     'Asp.NET': { bg: '#EDE9FE', color: '#5B21B6' },
     'C#': { bg: '#F0FDF4', color: '#166534' },
     'C++': { bg: '#FEF3C7', color: '#92400E' },
+    'Golang': { bg: '#E0F2FE', color: '#0369A1' },
+    'MongoDB': { bg: '#F0FDF4', color: '#166534' },
+    'Fiber': { bg: '#F3F4F6', color: '#374151' },
+    'JWT': { bg: '#FEF2F2', color: '#991B1B' },
+    'Machine Learning': { bg: '#FFF7ED', color: '#9A3412' },
+    'Scikit-learn': { bg: '#FFFBEB', color: '#92400E' },
+    'Pandas': { bg: '#EFF6FF', color: '#1E40AF' },
+    'Data Processing': { bg: '#F3F4F6', color: '#374151' },
   }
   const c = colors[label] || { bg: '#F3F4F6', color: '#374151' }
   return (
@@ -162,7 +188,7 @@ export default function Projects() {
                   border: '1px solid var(--gray-100)',
                 }}>
                   <NextImage
-                    src="/images/profile.jpg"
+                    src={p.images[0]}
                     alt={`${p.title} preview`}
                     fill
                     sizes="(max-width: 768px) 100vw, 30vw"
@@ -189,16 +215,23 @@ export default function Projects() {
 
                 {/* Actions */}
                 <div style={{ display: 'flex', gap: 8, paddingTop: 4 }}>
-                  <button style={{
-                    display: 'inline-flex', alignItems: 'center', gap: 5,
-                    padding: '6px 12px', borderRadius: 7,
-                    border: '1.5px solid var(--gray-200)', background: 'white',
-                    fontSize: 12, fontWeight: 600, color: 'var(--gray-700)', cursor: 'pointer',
-                    transition: 'all 0.2s',
-                  }}
-                    onMouseEnter={e => { e.currentTarget.style.borderColor = 'var(--gray-900)'; e.currentTarget.style.color = 'var(--gray-900)' }}
-                    onMouseLeave={e => { e.currentTarget.style.borderColor = 'var(--gray-200)'; e.currentTarget.style.color = 'var(--gray-700)' }}
-                  ><GitBranch size={12} /> View Github</button>
+                  <a
+                    href={p.github || '#'}
+                    target={p.github ? '_blank' : undefined}
+                    rel="noopener noreferrer"
+                    onClick={e => { if (!p.github) e.preventDefault() }}
+                    style={{
+                      display: 'inline-flex', alignItems: 'center', gap: 5,
+                      padding: '6px 12px', borderRadius: 7,
+                      border: '1.5px solid var(--gray-200)', background: 'white',
+                      fontSize: 12, fontWeight: 600, color: p.github ? 'var(--gray-700)' : 'var(--gray-400)',
+                      cursor: p.github ? 'pointer' : 'not-allowed',
+                      transition: 'all 0.2s', textDecoration: 'none',
+                      opacity: p.github ? 1 : 0.5,
+                    }}
+                    onMouseEnter={e => { if (p.github) { e.currentTarget.style.borderColor = 'var(--gray-900)'; e.currentTarget.style.color = 'var(--gray-900)' } }}
+                    onMouseLeave={e => { if (p.github) { e.currentTarget.style.borderColor = 'var(--gray-200)'; e.currentTarget.style.color = 'var(--gray-700)' } }}
+                  ><GitBranch size={12} /> View Github</a>
                   <button style={{
                     display: 'inline-flex', alignItems: 'center', gap: 5,
                     padding: '6px 12px', borderRadius: 7,

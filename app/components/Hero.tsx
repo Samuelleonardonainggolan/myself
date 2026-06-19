@@ -59,7 +59,7 @@ export default function Hero() {
             fontSize: 16, color: 'var(--gray-500)', lineHeight: 1.8,
             maxWidth: 560, marginBottom: 36,
           }}>
-            I am a software engineer with expertise in full-stack web development. I have experience in building scalable, secure and reliable web applications using various frameworks and technologies. I enjoy solving complex problems and learning new skills. I am passionate about creating high-quality code that follows best practices and industry standards.
+            I am a software engineer with expertise in full-stack web and mobile app development. I have experience in building scalable, secure and reliable web applications using various frameworks and technologies. I enjoy solving complex problems and learning new skills. I am passionate about creating high-quality code that follows best practices and industry standards.
           </p>
 
           {/* CTA buttons */}
@@ -84,7 +84,7 @@ export default function Hero() {
             onMouseEnter={e => { e.currentTarget.style.borderColor = 'var(--red)'; e.currentTarget.style.color = 'var(--red)' }}
             onMouseLeave={e => { e.currentTarget.style.borderColor = 'var(--gray-200)'; e.currentTarget.style.color = 'var(--gray-700)' }}
             >Contact  →</a>
-              <a href="/samuel%20leonardo%20nainggolan-cv.pdf" target="_blank" rel="noopener noreferrer" style={{
+              <a href="/CV-Samuel%20Leonardo%20Nainggolan.pdf" target="_blank" rel="noopener noreferrer" style={{
               display: 'inline-flex', alignItems: 'center', gap: 8,
               padding: '11px 24px', borderRadius: 8,
               background: 'white', color: 'var(--gray-700)',
@@ -134,7 +134,7 @@ export default function Hero() {
               inset: 0,
             }}>
               <Image
-                src="/images/profile.jpg"
+                src="/images/foto.jpeg"
                 alt="Samuel Nainggolan"
                 fill
                 priority

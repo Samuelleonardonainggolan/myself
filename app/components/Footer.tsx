@@ -3,9 +3,12 @@ import { ArrowUp } from 'lucide-react'
 
 export default function Footer() {
   const backToTop = () => {
-    document.documentElement.scrollTo({ top: 0, behavior: 'smooth' })
-    document.body.scrollTo({ top: 0, behavior: 'smooth' })
-    window.location.hash = 'hero'
+    const hero = document.getElementById('hero')
+    if (hero) {
+      hero.scrollIntoView({ behavior: 'smooth' })
+    } else {
+      window.scrollTo({ top: 0, behavior: 'smooth' })
+    }
   }
 
   return (
@@ -15,7 +18,7 @@ export default function Footer() {
       display: 'flex', alignItems: 'center', justifyContent: 'space-between',
     }}>
       <p style={{ fontSize: 13, color: 'var(--gray-400)' }}>
-        © 2026 Samuel Leonardo Nainggolan. All Rights Reserved.
+        © 2026 - Samuel Leonardo Nainggolan. All Rights Reserved.
       </p>
       <button
         type="button"

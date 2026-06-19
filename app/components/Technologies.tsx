@@ -17,7 +17,7 @@ const techs = [
   // { name: 'jQuery', icon: '$', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF', mono: true },
   
   // Backend - JavaScript/TypeScript
-  //{ name: 'Node.js', icon: '🟢', color: '#F0FDF4', border: '#BBF7D0', text: '#166534' },
+  { name: 'Node.js', icon: '🟢', color: '#F0FDF4', border: '#BBF7D0', text: '#166534' },
   // { name: 'Express.js', icon: '⚡', color: '#F3F4F6', border: '#D1D5DB', text: '#374151' },
   // { name: 'Nest.js', icon: '🪹', color: '#FEF2F2', border: '#FECACA', text: '#7F1D1D' },
   // { name: 'Fastify', icon: '⚡', color: '#FFFBEB', border: '#FDE68A', text: '#92400E' },
@@ -25,7 +25,7 @@ const techs = [
   // Backend - Python
   { name: 'Python', icon: '🐍', color: '#F0FDF4', border: '#BBF7D0', text: '#166534' },
   // { name: 'Django', icon: '🎸', color: '#ECFDF5', border: '#A7F3D0', text: '#065F46' },
-  // { name: 'Flask', icon: '🌶️', color: '#F3F4F6', border: '#D1D5DB', text: '#1F2937' },
+  //{ name: 'Flask', icon: '🌶️', color: '#F3F4F6', border: '#D1D5DB', text: '#1F2937' },
   { name: 'FastAPI', icon: '🚀', color: '#EFF6FF', border: '#BFDBFE', text: '#1E3A8A' },
   
   // Backend - PHP
@@ -59,7 +59,7 @@ const techs = [
   { name: 'MySQL', icon: '🗄️', color: '#F0FDF4', border: '#BBF7D0', text: '#166534' },
   // { name: 'PostgreSQL', icon: '🐘', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
   { name: 'MongoDB', icon: '🍃', color: '#F0FDF4', border: '#BBF7D0', text: '#166534' },
-  // { name: 'Firebase', icon: '🔥', color: '#FFF7ED', border: '#FED7AA', text: '#9A3412' },
+  { name: 'Firebase', icon: '🔥', color: '#FFF7ED', border: '#FED7AA', text: '#9A3412' },
   // { name: 'Redis', icon: '🔴', color: '#FEF2F2', border: '#FECACA', text: '#991B1B' },
   { name: 'SQLite', icon: '📦', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
   // { name: 'MariaDB', icon: '🐬', color: '#F0FDF4', border: '#BBF7D0', text: '#166534' },
@@ -81,8 +81,8 @@ const techs = [
   // { name: 'Ant Design', icon: '🐜', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
   
   // DevOps & Deployment
-  // { name: 'Docker', icon: '🐳', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
-  { name: 'Kubernetes', icon: '☸️', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
+  //{ name: 'Docker', icon: '🐳', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
+  //{ name: 'Kubernetes', icon: '☸️', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
   { name: 'Git', icon: '📝', color: '#FEF2F2', border: '#FECACA', text: '#991B1B' },
   { name: 'GitHub', icon: '🐙', color: '#F3F4F6', border: '#D1D5DB', text: '#374151' },
   // { name: 'GitLab', icon: '📦', color: '#FEF2F2', border: '#FECACA', text: '#991B1B' },
@@ -91,12 +91,12 @@ const techs = [
   // { name: 'GitHub Actions', icon: '⚡', color: '#F3F4F6', border: '#D1D5DB', text: '#111827' },
   
   // Cloud Platforms
-  { name: 'AWS', icon: '☁️', color: '#FFF7ED', border: '#FED7AA', text: '#9A3412' },
+  //{ name: 'AWS', icon: '☁️', color: '#FFF7ED', border: '#FED7AA', text: '#9A3412' },
   { name: 'Vercel', icon: '▲', color: '#F3F4F6', border: '#D1D5DB', text: '#374151' },
   // { name: 'Netlify', icon: '🚀', color: '#E0F2FE', border: '#BAE6FD', text: '#0369A1' },
   // { name: 'Heroku', icon: '⚡', color: '#EDE9FE', border: '#C7D2FE', text: '#5B21B6' },
   // { name: 'DigitalOcean', icon: '🔵', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
-  { name: 'Google Cloud', icon: '☁️', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
+  //{ name: 'Google Cloud', icon: '☁️', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
   // { name: 'Azure', icon: '☁️', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
   
   // API & Testing Tools
@@ -144,10 +144,24 @@ const techs = [
   // { name: 'Ethereum', icon: 'Ξ', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF', mono: true },
   // { name: 'Web3.js', icon: '🌐', color: '#FEF2F2', border: '#FECACA', text: '#991B1B' },
   
-  // // AI & Machine Learning
-  // { name: 'TensorFlow', icon: '🧠', color: '#FEF2F2', border: '#FECACA', text: '#991B1B' },
-  // { name: 'PyTorch', icon: '🔥', color: '#FEF2F2', border: '#FECACA', text: '#991B1B' },
-  // { name: 'OpenAI', icon: '🤖', color: '#ECFDF5', border: '#A7F3D0', text: '#065F46' },
+  // AI & Machine Learning
+  //{ name: 'TensorFlow', icon: '🧠', color: '#FEF2F2', border: '#FECACA', text: '#991B1B' },
+  //{ name: 'Scikit-learn', icon: '📈', color: '#FFFBEB', border: '#FDE68A', text: '#92400E' },
+  //{ name: 'Pandas', icon: '🐼', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
+  //{ name: 'NumPy', icon: '🔢', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
+  //{ name: 'Keras', icon: 'K', color: '#FEF2F2', border: '#FECACA', text: '#991B1B', mono: true },
+  //{ name: 'Seaborn', icon: '📊', color: '#E0F2FE', border: '#BAE6FD', text: '#0369A1' },
+  //{ name: 'Matplotlib', icon: '📉', color: '#F0FDF4', border: '#BBF7D0', text: '#166534' },
+  
+  // Tools & Miscellaneous
+  { name: 'Figma', icon: '🎨', color: '#FEF2F2', border: '#FECACA', text: '#991B1B' },
+  { name: 'VS Code', icon: '💻', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
+  { name: 'Trello', icon: '📋', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
+  { name: 'Tableau', icon: '📊', color: '#E0F2FE', border: '#BAE6FD', text: '#0369A1' },
+  //{ name: 'Overleaf', icon: '🍃', color: '#F0FDF4', border: '#BBF7D0', text: '#166534' },
+  { name: 'REST API', icon: '🔗', color: '#FFF7ED', border: '#FED7AA', text: '#9A3412' },
+  //{ name: 'JWT', icon: '🔐', color: '#F3F4F6', border: '#D1D5DB', text: '#374151' },
+  { name: 'JavaFX', icon: '☕', color: '#FEF2F2', border: '#FECACA', text: '#991B1B' },
   
   // // CMS & E-commerce
   // { name: 'WordPress', icon: '📝', color: '#EFF6FF', border: '#BFDBFE', text: '#1E40AF' },
