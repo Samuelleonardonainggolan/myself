@@ -10,7 +10,7 @@ const techs = [
   // Frontend - Frameworks & Libraries
   { name: 'React', icon: '⚛️', color: '#E0F2FE', border: '#BAE6FD', text: '#0369A1' },
   { name: 'Next.js', icon: '▲', color: '#F3F4F6', border: '#D1D5DB', text: '#111827' },
-  // { name: 'Vue.js', icon: '💚', color: '#F0FDF4', border: '#A7F3D0', text: '#065F46' },
+  { name: 'Vue.js', icon: '💚', color: '#F0FDF4', border: '#A7F3D0', text: '#065F46' },
   // { name: 'Nuxt.js', icon: '💚', color: '#ECFDF5', border: '#A7F3D0', text: '#064E3B' },
   // { name: 'Angular', icon: '🅰️', color: '#FEF2F2', border: '#FECACA', text: '#991B1B' },
   // { name: 'Svelte', icon: '⚡', color: '#FFF7ED', border: '#FDBA74', text: '#9A3412' },
@@ -34,7 +34,7 @@ const techs = [
   
   // Backend - Java/Kotlin
   { name: 'Java', icon: '☕', color: '#FEF2F2', border: '#FECACA', text: '#991B1B' },
-  // { name: 'Spring Boot', icon: '🍃', color: '#F0FDF4', border: '#BBF7D0', text: '#166534' },
+  { name: 'Spring Boot', icon: '🍃', color: '#F0FDF4', border: '#BBF7D0', text: '#166534' },
   // { name: 'Kotlin', icon: 'K', color: '#EDE9FE', border: '#C7D2FE', text: '#5B21B6', mono: true },
   
   // Backend - Others
