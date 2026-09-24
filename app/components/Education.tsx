@@ -49,6 +49,20 @@ const certs = [
 ]
 
 const experiences = [
+    {
+    role: 'IT Core Development Intern – Full-Stack Developer',
+    company: 'FIFGROUP (Member of Astra)',
+    location: 'Onsite (South Jakarta)',
+    period: 'Agus 2026 – Present',
+    points: [
+      'Contributed to the development and maintenance of internal web-based applications as part of the IT Core Development team.',
+      'Developed backend services using Spring Boot and Java to implement business logic, RESTful APIs, and database integration.',
+      'Built and maintained frontend components using Vue.js to support interactive and responsive internal application interfaces.',
+      'Worked with Oracle Database for data management, including querying, managing relational data, and integrating database operations with backend services.',
+      'Used DBeaver for database development, SQL queries, data inspection, and troubleshooting during application development.',
+      'Implemented and tested RESTful API endpoints using Swagger for API documentation and verification.',
+    ],
+  },
   {
     role: 'AI Engineer',
     company: 'Coding Camp Powered by DBS Foundation',
@@ -65,7 +79,7 @@ const experiences = [
     role: 'Deputy Head of Public Relations',
     company: 'HIMPUNAN',
     location: 'Del Institute of Technology',
-    period: 'Sep 2025 – Present',
+    period: 'Sep 2025 – Okt 2026',
     points: [
       'Managed organizational branding and public communication activities.',
       'Coordinated collaboration between internal divisions and external stakeholders.',
