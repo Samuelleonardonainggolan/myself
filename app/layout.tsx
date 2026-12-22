@@ -3,7 +3,7 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'Samuel Leonardo Nainggolan',
-  description: 'Software engineer with expertise in full-stack web development.',
+  description: 'Software Developer with expertise in full-stack web development.',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -1,6 +1,7 @@
 'use client'
 import { GitBranch, Globe, Mail } from 'lucide-react'
 import Image from 'next/image'
+import heroPhoto from '@/public/images/foto.jpeg'
 
 export default function Hero() {
   return (
@@ -38,7 +39,7 @@ export default function Hero() {
             marginBottom: 24,
           }}>
             <div style={{ width: 6, height: 6, borderRadius: '50%', background: 'var(--red)', animation: 'pulse-dot 2s infinite' }} />
-            <span style={{ fontSize: 12, fontWeight: 600, color: 'var(--red)', letterSpacing: '0.04em' }}>Software Engineer</span>
+            <span style={{ fontSize: 12, fontWeight: 600, color: 'var(--red)', letterSpacing: '0.04em' }}>Software Developer</span>
           </div>
 
           {/* Name */}
@@ -59,7 +60,7 @@ export default function Hero() {
             fontSize: 16, color: 'var(--gray-500)', lineHeight: 1.8,
             maxWidth: 560, marginBottom: 36,
           }}>
-            I am a software engineer with expertise in full-stack web and mobile app development. I have experience in building scalable, secure and reliable web applications using various frameworks and technologies. I enjoy solving complex problems and learning new skills. I am passionate about creating high-quality code that follows best practices and industry standards.
+            I am a Software Developer with expertise in full-stack web and mobile app development. I have experience in building scalable, secure and reliable web applications using various frameworks and technologies. I enjoy solving complex problems and learning new skills. I am passionate about creating high-quality code that follows best practices and industry standards.
           </p>
 
           {/* CTA buttons */}
@@ -134,10 +135,10 @@ export default function Hero() {
               inset: 0,
             }}>
               <Image
-                src="/images/foto.jpeg"
+                src={heroPhoto}
                 alt="Samuel Nainggolan"
                 fill
-                priority
+                preload
                 sizes="(max-width: 768px) 70vw, 280px"
                 style={{ objectFit: 'cover', objectPosition: 'center top' }}
               />

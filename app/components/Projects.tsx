@@ -30,7 +30,7 @@ const projects = [
   {
     title: 'Sistem Informasi SD Swasta Filadelfia Tarutung Berbasis Website',
     tags: ['HTML', 'CSS', 'JavaScript', 'PHP', 'MySQL', 'Bootstrap'],
-    desc: 'The platform enables seamless access for public users to explore school profiles, latest news, facilities, and alumni data, while providing an admin dashboard for the principal to efficiently manage content through full CRUD operations. This system addresses inefficiencies in traditional communication channels by delivering structured, accurate, and real-time information. Designed with a responsive UI and built using PHP, MySQL, and Bootstrap, the project follows software engineering best practices including system analysis, use case modeling, ERD design, and structured database implementation.',
+    desc: 'The platform enables seamless access for public users to explore school profiles, latest news, facilities, and alumni data, while providing an admin dashboard for the principal to efficiently manage content through full CRUD operations. This system addresses inefficiencies in traditional communication channels by delivering structured, accurate, and real-time information. Designed with a responsive UI and built using PHP, MySQL, and Bootstrap, the project follows software developer best practices including system analysis, use case modeling, ERD design, and structured database implementation.',
     tagColors: { HTML: '#E34F26', CSS: '#1572B6', JavaScript: '#F7DF1E', PHP: '#777BB4', MySQL: '#4479A1', Bootstrap: '#7952B3' },
     images: ['/images/profile.jpg', '/images/profile.jpg', '/images/profile.jpg'],
     github: 'https://github.com/Samuelleonardonainggolan/PROYEK.git',
@@ -38,18 +38,19 @@ const projects = [
   {
     title: 'Sistem Informasi Harga Pasar Toba Berbasis Web dan Mobile',
     tags: ['React', 'Flutter', 'Golang', 'REST API', 'MySQL', 'JWT'],
-    desc: 'The platform serves multiple stakeholders including government (Koperindag), market managers, and the public, enabling real-time price monitoring, multi-market data aggregation, and data-driven decision making. Key features include role-based authentication, centralized price management, category and market administration, historical price tracking with graphical insights, and automated report generation (PDF/Excel). Built using Flutter for mobile, web technologies for frontend, and Golang RESTful APIs with MySQL database. Developed following Waterfall methodology with complete system design artifacts including UML diagrams, ERD, and structured software engineering practices.',
+    desc: 'The platform serves multiple stakeholders including government (Koperindag), market managers, and the public, enabling real-time price monitoring, multi-market data aggregation, and data-driven decision making. Key features include role-based authentication, centralized price management, category and market administration, historical price tracking with graphical insights, and automated report generation (PDF/Excel). Built using Flutter for mobile, web technologies for frontend, and Golang RESTful APIs with MySQL database. Developed following Waterfall methodology with complete system design artifacts including UML diagrams, ERD, and structured software developer practices.',
     tagColors: { React: '#61DAFB', Flutter: '#02569B', 'Golang': '#00ADD8', 'REST API': '#FF6F00', MySQL: '#4479A1', JWT: '#000000' },
     images: ['/images/pasar1.png', '/images/pasar2.png', '/images/pasar3.png', '/images/pasar4.png', '/images/pasar5.jpeg', '/images/pasar6.png'],
     github: 'https://github.com/yosiagurning/AdminRetribusiHarga.git',
   },
-  // {
-  //   title: 'Sistem Informasi Administrasi Yayasan Pendidikan Anak Rumah Damai',
-  //   tags: ['Laravel', 'MySQL'],
-  //   desc: 'A web-based information system developed to manage administrative data for the Rumah Damai Foundation, including student records, financial tracking, and academic reports.',
-  //   tagColors: { Laravel: '#FF2D20', MySQL: '#4479A1' },
-  //   images: ['/images/profile.jpg', '/images/profile.jpg', '/images/profile.jpg'],
-  // },
+  {
+    title: 'Analisis Linearitas Pendidikan Terhadap Pekerjaan di Sumatera Utara',
+    tags: ['Laravel', 'MySQL'],
+    desc: 'This project aims to analyze the relationship between education and employment in North Sumatra to understand the level of education-job alignment, identify the determinants of this alignment, and provide policy recommendations.',
+    decc: 'Its benefits include: 1. Providing an overview of the relationship and alignment between education levels and the types of employment held by the population in North Sumatra Province. 2. Serving as a reference for local government in data-driven human resource planning and development. 3. Applying Data Science and Machine Learning techniques to the analysis of population data in a real-world context.',
+    tagColors: { Laravel: '#FF2D20', MySQL: '#4479A1' },
+    images: ['/images/profile.jpg', '/images/profile.jpg', '/images/profile.jpg'],
+  },
   // {
   //   title: 'Ternak Sepatu',
   //   tags: ['Asp.NET', 'C#', 'JavaScript'],
